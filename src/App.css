@@ -1,0 +1,49 @@
+/* CONTAINER PRINCIPAL */
+#root {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+  min-height: 100vh;
+}
+
+/* LOGO (caso ainda use) */
+.logo {
+  height: 70px;
+  padding: 10px;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+  filter: drop-shadow(0 0 10px rgba(255, 145, 77, 0.5));
+}
+
+/* ANIMAÇÃO SUAVE (opcional) */
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Se quiser manter animação */
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+/* CARD PADRÃO (fallback) */
+.card {
+  padding: 20px;
+  border-radius: 12px;
+}
+
+/* TEXTO PADRÃO */
+.read-the-docs {
+  color: #777;
+  font-size: 14px;
+}

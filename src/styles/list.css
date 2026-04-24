@@ -1,0 +1,78 @@
+.container {
+  width: 100%;
+  padding: 40px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* CARD */
+.card {
+  background: #ffffff;
+  padding: 20px;
+  margin-bottom: 18px;
+  border-radius: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+  transition: all 0.25s ease;
+  border-left: 6px solid #ff914d; /* detalhe pet 🐾 */
+}
+
+/* EFEITO HOVER */
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* TEXTO DO CARD */
+.card strong {
+  font-size: 18px;
+  color: #333;
+}
+
+.card p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #666;
+}
+
+/* AÇÕES */
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+/* BOTÃO EDITAR */
+.edit-btn {
+  background: linear-gradient(135deg, #4facfe, #2563eb);
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.25s ease;
+}
+
+.edit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(37, 99, 235, 0.3);
+}
+
+/* BOTÃO EXCLUIR */
+.delete-btn {
+  background: linear-gradient(135deg, #ff6b6b, #dc2626);
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.25s ease;
+}
+
+.delete-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(220, 38, 38, 0.3);
+}
